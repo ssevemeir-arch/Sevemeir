@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StandUp Digital | Anti-Cyberbullying Campaign</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased selection:bg-indigo-600 selection:text-white">
+
+    <!-- Crisis Top Banner -->
+    <div class="bg-slate-900 text-white text-xs sm:text-sm py-2.5 px-4 text-center border-b border-slate-800">
+        <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-2 sm:gap-4">
+            <span class="inline-flex items-center gap-1.5 font-semibold text-amber-400">
+                <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                Need immediate help?
+            </span>
+            <span class="text-slate-300">Free, confidential 24/7 support is available.</span>
+            <a href="#resources" class="underline font-semibold text-white hover:text-indigo-300 transition">Get Crisis Resources &rarr;</a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="sticky top-0 z-40 glass-card border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-teal-500 flex items-center justify-center text-white font-extrabold text-lg shadow-sm group-hover:scale-105 transition">
+                    S
+                </div>
+                <span class="font-extrabold text-xl tracking-tight text-slate-900">StandUp<span class="text-indigo-600">Digital</span></span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#learn" class="hover:text-indigo-600 transition">Action Guide</a>
+                <a href="#quiz" class="hover:text-indigo-600 transition">Scenario Simulator</a>
+                <a href="#pledge" class="hover:text-indigo-600 transition">Pledge Wall</a>
+                <a href="#resources" class="hover:text-indigo-600 transition">24/7 Support</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="#pledge" class="bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition">
+                    Take the Pledge
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28 bg-gradient-to-b from-indigo-50/70 via-white to-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-100/80 text-indigo-800 text-xs font-bold uppercase tracking-wider">
+                    <span>Youth Digital Safety Initiative</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.12]">
+                    Behind every screen is a <span class="gradient-text">real human being.</span>
+                </h1>
+                <p class="text-lg text-slate-600 leading-relaxed max-w-2xl">
+                    Words online leave lasting marks offline. Join thousands of students, creators, and allies building safer group chats, comment sections, and gaming lobbies.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#pledge" class="bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3.5 rounded-xl shadow-md shadow-indigo-200 transition">
+                        Sign the Upstander Pledge
+                    </a>
+                    <a href="#quiz" class="bg-white hover:bg-slate-100 text-slate-800 font-bold px-6 py-3.5 rounded-xl border border-slate-200 transition">
+                        Try the Scenario Quiz
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200/80 max-w-lg">
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-slate-900">46%</div>
+                        <div class="text-xs text-slate-500 font-medium mt-0.5">of teens experience cyberbullying</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-teal-600">57%</div>
+                        <div class="text-xs text-slate-500 font-medium mt-0.5">of bullying stops within 10s when peers step in</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl sm:text-3xl font-extrabold text-indigo-600" id="hero-pledge-count">14,284</div>
+                        <div class="text-xs text-slate-500 font-medium mt-0.5">upstanders pledged so far</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Interactive Visual Card -->
+            <div class="lg:col-span-5">
+                <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-200/60 border border-slate-100 space-y-5 relative">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-teal-100 text-teal-700 flex items-center justify-center font-bold">
+                                #
+                            </div>
+                            <div>
+                                <div class="font-bold text-sm text-slate-900">Live Impact Feed</div>
+                                <div class="text-xs text-slate-500">Turning toxicity into support</div>
+                            </div>
+                        </div>
+                        <span class="px-2.5 py-1 text-xs font-bold rounded-full bg-teal-50 text-teal-700">Active</span>
+                    </div>
+
+                    <!-- Simulated Messages -->
+                    <div class="space-y-3.5 text-sm">
+                        <div class="p-3.5 rounded-2xl bg-rose-50/70 border border-rose-100 text-slate-700">
+                            <div class="flex items-center justify-between text-xs text-rose-600 font-semibold mb-1">
+                                <span>@anonymous_user</span>
+                                <span>Harmful Comment</span>
+                            </div>
+                            <p class="line-through text-slate-400">"Nobody wants you in this server, just delete your account."</p>
+                        </div>
+
+                        <div class="flex justify-center">
+                            <div class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-bold">
+                                &darr; Upstander Action Taken
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-teal-50/80 border border-teal-200 text-slate-800 shadow-sm">
+                            <div class="flex items-center justify-between text-xs text-teal-700 font-bold mb-1">
+                                <span>@maya_creates (Upstander)</span>
+                                <span>Reported &amp; Supported</span>
+                            </div>
+                            <p class="font-medium">"Hey, ignore them. Your artwork is awesome and we're glad you're here. Reported that account."</p>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 text-center">
+                        <p class="text-xs text-slate-500">One supportive reply can change someone's entire week.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Educational Guide Section -->
+    <section id="learn" class="py-20 bg-white border-y border-slate-200/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="max-w-2xl mb-14">
+                <span class="text-indigo-600 font-bold text-sm uppercase tracking-wider">Know &amp; Act</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">How to Recognize &amp; Stop Cyberbullying</h2>
+                <p class="text-slate-600 mt-3 text-base">Whether you are being targeted or witnessing harassment happen to someone else, clear steps make all the difference.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1: What it looks like -->
+                <div class="p-7 rounded-2xl bg-slate-50 border border-slate-200/80 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center font-extrabold text-xl">
+                        01
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Recognize the Signs</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Cyberbullying isn't just mean comments. It includes repeated harassment across DMs, group chats, and games:
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-600 font-bold">&bull;</span>
+                            <span><strong>Exclusion &amp; Pile-ons:</strong> Coordinated dogpiling or locking someone out of group chats.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-600 font-bold">&bull;</span>
+                            <span><strong>Doxxing &amp; Leaks:</strong> Sharing private photos, rumors, or personal info without consent.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-600 font-bold">&bull;</span>
+                            <span><strong>Impersonation:</strong> Fake profiles created to humiliate or trick someone.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 2: If It Happens to You -->
+                <div class="p-7 rounded-2xl bg-indigo-50/50 border border-indigo-100 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-extrabold text-xl">
+                        02
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Stop, Block, Tell</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        If you are targeted online, remember that it is <strong>never your fault</strong>. Follow these three steps immediately:
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-start gap-2">
+                            <span class="text-indigo-600 font-bold">1.</span>
+                            <span><strong>Don't Retaliate:</strong> Bullies want an emotional reaction. Step away from the screen.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-indigo-600 font-bold">2.</span>
+                            <span><strong>Screenshot &amp; Block:</strong> Save timestamps and URLs as evidence, then block and report the account.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-indigo-600 font-bold">3.</span>
+                            <span><strong>Tell a Trusted Adult:</strong> Share evidence with a parent, school counselor, or support helpline.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Card 3: Being an Upstander -->
+                <div class="p-7 rounded-2xl bg-teal-50/50 border border-teal-100 space-y-4">
+                    <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center font-extrabold text-xl">
+                        03
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900">Be an Upstander</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Silence can feel like agreement to someone being attacked. You don't have to start a fight to help:
+                    </p>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-start gap-2">
+                            <span class="text-teal-600 font-bold">&check;</span>
+                            <span><strong>Reach Out Privately:</strong> DM the person targeted to say, "I saw that post. Are you okay?"</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-teal-600 font-bold">&check;</span>
+                            <span><strong>Refuse to Forward:</strong> Never share, laugh at, or screenshot humiliating rumors.</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-teal-600 font-bold">&check;</span>
+                            <span><strong>Mass Report:</strong> Use platform reporting tools to remove abusive posts faster.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Scenario Simulator -->
+    <section id="quiz" class="py-20 bg-slate-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-teal-600 font-bold text-sm uppercase tracking-wider">Interactive Training</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">What Would You Do?</h2>
+                <p class="text-slate-600 mt-3">Test your digital instincts in 4 real-world online scenarios.</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-lg shadow-slate-200/60 border border-slate-200/80 p-6 sm:p-10">
+                <!-- Progress Bar -->
+                <div class="flex items-center justify-between text-xs font-bold text-slate-500 mb-2">
+                    <span id="quiz-progress-text">Scenario 1 of 4</span>
+                    <span id="quiz-score-text">Score: 0</span>
+                </div>
+                <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-8">
+                    <div id="quiz-progress-bar" class="h-full bg-indigo-600 transition-all duration-300" style="width: 25%"></div>
+                </div>
+
+                <!-- Quiz Container -->
+                <div id="quiz-content" class="space-y-6">
+                    <div class="inline-block px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold" id="quiz-platform">
+                        Platform: Group Chat
+                    </div>
+                    <h3 id="quiz-question" class="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
+                        Someone posts an embarrassing edited photo of a classmate in a large group chat, and people start adding laughing emojis. What is your best move?
+                    </h3>
+
+                    <div id="quiz-options" class="space-y-3">
+                        <!-- Options injected via JS -->
+                    </div>
+
+                    <!-- Feedback Box -->
+                    <div id="quiz-feedback" class="hidden p-5 rounded-2xl border text-sm leading-relaxed"></div>
+
+                    <div class="flex justify-end pt-2">
+                        <button id="quiz-next-btn" class="hidden bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-xl transition">
+                            Next Scenario &rarr;
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Quiz Result Screen -->
+                <div id="quiz-result" class="hidden text-center py-6 space-y-5">
+                    <div class="w-16 h-16 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center mx-auto text-3xl font-extrabold">
+                        &#9733;
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-extrabold text-slate-900" id="result-title">Certified Upstander!</h3>
+                    <p class="text-slate-600 max-w-md mx-auto" id="result-summary">You scored 4 out of 4.</p>
+                    <div class="flex flex-wrap justify-center gap-3 pt-2">
+                        <button onclick="resetQuiz()" class="px-5 py-2.5 rounded-xl border border-slate-300 font-bold text-slate-700 hover:bg-slate-50 transition">
+                            Retake Scenarios
+                        </button>
+                        <a href="#pledge" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold transition">
+                            Add Your Name to the Pledge
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Pledge Section & Digital Wall -->
+    <section id="pledge" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <!-- Pledge Form -->
+                <div class="lg:col-span-5 bg-slate-800/80 border border-slate-700 rounded-3xl p-7 sm:p-8 space-y-6">
+                    <div>
+                        <span class="text-teal-400 font-bold text-xs uppercase tracking-wider">Join the Movement</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold mt-1">Sign the Digital Pledge</h2>
+                        <p class="text-slate-300 text-sm mt-2">
+                            "I pledge to treat others with respect online, refuse to spread hate, and speak up when I see someone being targeted."
+                        </p>
+                    </div>
+
+                    <form id="pledge-form" class="space-y-4">
+                        <div>
+                            <label for="pledge-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">First Name or Handle *</label>
+                            <input type="text" id="pledge-name" required maxlength="30" placeholder="e.g., Jordan M. or @jordan_vibes"
+                                class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-teal-400 text-sm">
+                        </div>
+
+                        <div>
+                            <label for="pledge-role" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">I am a...</label>
+                            <select id="pledge-role"
+                                class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-teal-400 text-sm">
+                                <option value="Student">Student</option>
+                                <option value="Gamer / Creator">Gamer / Creator</option>
+                                <option value="Parent / Guardian">Parent / Guardian</option>
+                                <option value="Educator / Coach">Educator / Coach</option>
+                                <option value="Community Ally">Community Ally</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="pledge-note" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">Message of Support (Optional)</label>
+                            <textarea id="pledge-note" rows="2" maxlength="120" placeholder="Share a positive note for the community wall..."
+                                class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 focus:outline-none focus:border-teal-400 text-sm"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-teal-500 hover:bg-teal-400 text-slate-950 font-extrabold py-3.5 rounded-xl transition shadow-lg shadow-teal-500/20">
+                            Add My Pledge
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Live Wall -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="flex flex-wrap items-end justify-between gap-4 border-b border-slate-800 pb-5">
+                        <div>
+                            <h3 class="text-2xl font-extrabold">Upstander Wall</h3>
+                            <p class="text-slate-400 text-sm mt-1">Recent commitments from people standing against online cruelty.</p>
+                        </div>
+                        <div class="bg-slate-800 px-4 py-2 rounded-xl border border-slate-700 text-right">
+                            <div class="text-xs text-slate-400 font-semibold">Total Signatures</div>
+                            <div class="text-2xl font-extrabold text-teal-400" id="wall-pledge-count">14,284</div>
+                        </div>
+                    </div>
+
+                    <div id="pledge-wall-grid" class="grid sm:grid-cols-2 gap-4">
+                        <!-- Wall cards populated via JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 24/7 Crisis & Support Resources -->
+    <section id="resources" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="max-w-2xl mb-12">
+                <span class="text-rose-600 font-bold text-sm uppercase tracking-wider">You Are Not Alone</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">Confidential Help &amp; Reporting Tools</h2>
+                <p class="text-slate-600 mt-3">If cyberbullying is affecting your mental health or safety, reach out right now. Support is free, anonymous, and available 24/7.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Resource 1 -->
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded-md bg-rose-100 text-rose-700 text-xs font-bold mb-3">24/7 Call or Text</span>
+                        <h3 class="text-lg font-extrabold text-slate-900">988 Suicide &amp; Crisis Lifeline</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Free, confidential emotional support for anyone in distress or feeling overwhelmed.</p>
+                    </div>
+                    <a href="tel:988" class="block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold py-2.5 rounded-xl transition">
+                        Call or Text 988
+                    </a>
+                </div>
+
+                <!-- Resource 2 -->
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded-md bg-indigo-100 text-indigo-700 text-xs font-bold mb-3">24/7 Text Support</span>
+                        <h3 class="text-lg font-extrabold text-slate-900">Crisis Text Line</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Text with a trained crisis counselor from anywhere in the US or Canada.</p>
+                    </div>
+                    <a href="sms:741741&body=HOME" class="block text-center bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold py-2.5 rounded-xl transition">
+                        Text HOME to 741741
+                    </a>
+                </div>
+
+                <!-- Resource 3 -->
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded-md bg-teal-100 text-teal-700 text-xs font-bold mb-3">Action Guides</span>
+                        <h3 class="text-lg font-extrabold text-slate-900">StopBullying.gov</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">Step-by-step guides on reporting cyberbullying across major social apps and schools.</p>
+                    </div>
+                    <a href="https://www.stopbullying.gov/cyberbullying/how-to-report" target="_blank" rel="noopener noreferrer" class="block text-center bg-teal-600 hover:bg-teal-700 text-white text-sm font-bold py-2.5 rounded-xl transition">
+                        App Reporting Directory &nearr;
+                    </a>
+                </div>
+
+                <!-- Resource 4 -->
+                <div class="p-6 rounded-2xl border border-slate-200 bg-slate-50 flex flex-col justify-between space-y-4">
+                    <div>
+                        <span class="inline-block px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 text-xs font-bold mb-3">LGBTQ+ Youth</span>
+                        <h3 class="text-lg font-extrabold text-slate-900">The Trevor Project</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">24/7 crisis intervention and safe social space for LGBTQ+ young people.</p>
+                    </div>
+                    <a href="sms:678678&body=START" class="block text-center bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold py-2.5 rounded-xl transition">
+                        Text START to 678-678
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-600 to-teal-500 flex items-center justify-center text-white font-extrabold text-sm">
+                    S
+                </div>
+                <span class="font-extrabold text-lg text-white">StandUp<span class="text-indigo-400">Digital</span></span>
+            </div>
+            <p class="text-xs text-center sm:text-right max-w-md">
+                Built to empower students, creators, and communities to stand up against online harassment. Share this campaign to make your digital spaces safer.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
